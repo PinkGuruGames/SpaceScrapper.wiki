@@ -38,7 +38,7 @@
 - If you use one line if statements, break the line after the condition
 
 #### Code style
-- Prefer if statements with ` { } ` unless it hiders readability
+- Prefer if statements with ` { } ` unless it hinders readability
 - Guard clauses should not use ` { } `
 - Put a space between keywords and arguments like so ` if (condition) `
 - **Do not** use ` regions `
@@ -51,4 +51,4 @@
 #### Enums and Lists
 - Last element of a list or enum should also be followed with ` , `
 - Use PascalCase for enum options
-- Flags should have explicit values introduced via shift operatir like so ` SomeEnumOption = 1 << 5 `
+- Flags should have explicit values introduced via shift operator like so ` SomeEnumOption = 1 << 5 `
