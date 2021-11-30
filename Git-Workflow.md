@@ -8,7 +8,7 @@ When you want to contribute:
 2. Create corresponding task branch
 3. Commit to said branch changes, those commits can even contain code that does not compile 
 4. When you are done with the task, Pull Request to ` main ` 
-5. The branch is merges with the main one and can be safely removed
+5. The branch is merged with the main one and can be safely removed
 
 (refer to [Styling Guide](https://github.com/PinkGuruGames/SpaceScrapper/wiki/Styling-Guide) for more information regarding naming)
 
