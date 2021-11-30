@@ -8,7 +8,7 @@
 - Avoid types in asset names
 
 # C#
-### Names
+#### Names
 - **PascalCase** for everything but:
 - **camelCase** for private variables, local variables and parameters
 - **_camelCaseWithUnderscore** for backing fields
@@ -22,22 +22,22 @@
 - Use thise suffixes:
     * ` ...Async ` - Async methods returning Task
 
-### Keywords and Attributes
+#### Keywords and Attributes
 - Use explicit ` private `
 - You can use ` var ` when that makes the code nicer without hindering readability
 - Inline attribute in case only one is present, place the attribute above the member otherwise
 
-### Namespaces
+#### Namespaces
 - **Always** place the code within a namespace, do not leave anything in global scope
 - Use ` using ` over using namespaces in code, that is avoid ` System.Collections.Generic.List ` and similar in code
 - Remove unused ` using ` statements
 
-### Indentation rules
+#### Indentation rules
 - Indent by 4 spaces
 - Put the bracket on a new line
 - If you use one line if statements, break the line after the condition
 
-### Code style
+#### Code style
 - Prefer if statements with ` { } ` unless it hiders readability
 - Guard clauses should not use ` { } `
 - Put a space between keywords and arguments like so ` if (condition) `
@@ -45,10 +45,10 @@
 - Do use lambdas and expression body properties when it makes sense
 - Do not use expression body methods
 
-### Memeber order
+#### Member order
 - https://github.com/DotNetAnalyzers/StyleCopAnalyzers/blob/master/documentation/SA1201.md
 
-### Enums and Lists
+#### Enums and Lists
 - Last element of a list or enum should also be followed with ` , `
 - Use PascalCase for enum options
 - Flags should have explicit values introduced via shift operatir like so ` SomeEnumOption = 1 << 5 `
