@@ -1,6 +1,6 @@
 # Git
-- Commit messages use **imperative present tense** with first letter capitalized, that is ` Add running `, ` Change inventory system `
-- Branches use **lower-kebab-case** and are written as nouns, that is ` task/boss-balance `, ` task/inventory-addition `
+- Commit messages using **imperative present tense** with first letter capitalized, that is e.g. ` Add running `, ` Change inventory system `
+- Branches use **lower-kebab-case** and are written as nouns, that is e.g. ` task/boss-balance `, ` task/inventory-addition `
 
 # Unity
 - Use empty objects prefixed with ` --- ` to create headers
@@ -19,7 +19,7 @@
     * ` I... ` - Interfaces
     * ` Try... ` - Methods with out parameters that return bool
     * ` Co_ ` - Coroutines
-- Use thise suffixes:
+- Use those suffixes:
     * ` ...Async ` - Async methods returning Task
 
 #### Keywords and Attributes
@@ -40,7 +40,7 @@
 #### Code style
 - Prefer if statements with ` { } ` unless it hinders readability
 - Guard clauses should not use ` { } `
-- Put a space between keywords and arguments like so ` if (condition) `
+- Put a space between keywords and arguments like so: ` if (condition) `
 - **Do not** use ` regions `
 - Do use lambdas and expression body properties when it makes sense
 - Do not use expression body methods
