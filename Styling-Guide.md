@@ -13,6 +13,10 @@
 - **camelCase** for private variables, local variables and parameters
 - **_camelCaseWithUnderscore** for backing fields
 - **Nouns** for types
+    * Single-word type names should preferably be used for POCOs
+    * Suffixes like `-Controller` or `-Manager` can be used as fitting
+    * Arbitrary names (e.g. `UserInterface`) are to be avoided
+    * Abbreviations may be used for common terms (e.g. "User Interface" ➜ "UI")
 - **Verbs** for methods
 - **Adjectives** for interfaces
 - Use those prefixes:
