@@ -52,6 +52,7 @@
 #### Member order
 - By member type: https://github.com/DotNetAnalyzers/StyleCopAnalyzers/blob/master/documentation/SA1201.md
 - By access modifier: https://github.com/DotNetAnalyzers/StyleCopAnalyzers/blob/master/documentation/SA1202.md
+- Fields denoted with the `[SerializeField]` attribute should appear above all other fields
 
 #### Enums and Lists
 - Last element of a list or enum should also be followed with ` , `
