@@ -50,7 +50,8 @@
 - Do not use expression body methods
 
 #### Member order
-- https://github.com/DotNetAnalyzers/StyleCopAnalyzers/blob/master/documentation/SA1201.md
+- By member type: https://github.com/DotNetAnalyzers/StyleCopAnalyzers/blob/master/documentation/SA1201.md
+- By access modifier: https://github.com/DotNetAnalyzers/StyleCopAnalyzers/blob/master/documentation/SA1202.md
 
 #### Enums and Lists
 - Last element of a list or enum should also be followed with ` , `
